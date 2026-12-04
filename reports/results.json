@@ -1,0 +1,103 @@
+{
+  "project": "SelectiveRiskCurve",
+  "number": 43,
+  "status": "local_run_passed",
+  "timestamp_utc": "2026-12-04T16:36:03Z",
+  "duration_seconds": 0.18951773643493652,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "mcp": "2.3.0"
+  },
+  "source_sha256": {
+    "common.py": "f195b9f74b106fc8deb5aa2d5f220ffc308c53f4491f5b698328a393827f0702",
+    "experiment.py": "faa682a04a673c822612ae9fb888aa19e1a6f5346a8693cbed11eec12c64eb81",
+    "project.json": "5bc070517986b9fd047818ac319839bf7581e2af087ccee12b0de997dc181f5c",
+    "requirements.txt": "33eb232b2ead4ffff0e3b1256e457b26477d2ea6eded746b44a2bbcb53463814",
+    "run.py": "87dce0e01f672499c6cf59c0de271ece93cb7a6f260c8d68ef9b6aa5a8698110"
+  },
+  "result": {
+    "validation_selected": 0.75,
+    "evaluation_operating_point": {
+      "threshold": 0.75,
+      "coverage": 0.73,
+      "accepted": 146,
+      "risk": 0.07534246575342465
+    },
+    "evaluation_curve": [
+      {
+        "threshold": 0.5,
+        "coverage": 1.0,
+        "accepted": 200,
+        "risk": 0.17
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.98,
+        "accepted": 196,
+        "risk": 0.16326530612244897
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.91,
+        "accepted": 182,
+        "risk": 0.13736263736263737
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.85,
+        "accepted": 170,
+        "risk": 0.11764705882352941
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.79,
+        "accepted": 158,
+        "risk": 0.10759493670886076
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.73,
+        "accepted": 146,
+        "risk": 0.07534246575342465
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.665,
+        "accepted": 133,
+        "risk": 0.05263157894736842
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.555,
+        "accepted": 111,
+        "risk": 0.018018018018018018
+      },
+      {
+        "threshold": 0.8999999999999999,
+        "coverage": 0.47,
+        "accepted": 94,
+        "risk": 0.010638297872340425
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.35,
+        "accepted": 70,
+        "risk": 0.0
+      }
+    ],
+    "checks": [
+      "Threshold 0.5 accepts every binary case",
+      "Empty accepted set reports undefined risk"
+    ],
+    "scope": "Confidence-based abstention on synthetic classification; validation minimum coverage does not guarantee test coverage or selective risk."
+  },
+  "models_used": [],
+  "publication_note": "Local fixture checks passed, not independent validation or user approval. Review this run before publishing."
+}

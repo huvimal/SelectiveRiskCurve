@@ -1,0 +1,13 @@
+{
+  "number": 43,
+  "name": "SelectiveRiskCurve",
+  "short": "Confidence and abstention",
+  "summary": "Choose an abstention operating point on validation data and report evaluation risk versus coverage.",
+  "scope": "Confidence-based abstention on synthetic classification; validation minimum coverage does not guarantee test coverage or selective risk.",
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "Data Processing",
+    "Software Testing"
+  ]
+}
